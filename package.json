@@ -1,0 +1,12 @@
+{
+  "name": "ochena",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "geoip-lite": "^1.4.10"
+  }
+}
